@@ -39,13 +39,13 @@ Construtor visual de formulários em React: monte formulários arrastando campos
 
 ## Stack
 
-- [React 18](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/) (strict)
+- [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/) (strict)
 - [Vite](https://vite.dev/)
 - [Tailwind CSS 3](https://tailwindcss.com/) com design tokens para temas claro e escuro
 - [lucide-react](https://lucide.dev/) para ícones
 - [Vitest](https://vitest.dev/) + [Testing Library](https://testing-library.com/) para testes
 - ESLint
-- GitHub Actions (lint, testes e build no Node 20)
+- GitHub Actions (lint, testes e build no Node 22)
 
 ## Estrutura de pastas
 
